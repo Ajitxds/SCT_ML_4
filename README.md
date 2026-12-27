@@ -13,7 +13,7 @@ SkillCraft Technology ML Internship, Task 04.
 - Early stopping on validation loss
 
 ## Result
-Test accuracy: 0.8285%
+Test accuracy: 82.85%
 
 ## Tools
 Python, TensorFlow/Keras, NumPy, Matplotlib, scikit-learn
